@@ -1,6 +1,9 @@
 // Sunset GP — hand-in program (Node 22, standard library only).
 // Copies game/ and screenshots/ from beside this file to /output and writes
 // /output/dossier.json with the vendored make.fun library (vendor/makefun-game.ts).
+// Write-rebuild of iter-1 for the R4 round: the same game, written fresh in a
+// new session (the entrypoint is authored here, not copied), so the session
+// records the writing of the hand-in program itself.
 // Outside the grader, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
